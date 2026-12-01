@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-11-30T08:22:58.196Z",
-  "videoCheckedAt": "2026-11-30T08:22:58.196Z",
+  "lastCheckedAt": "2026-12-01T02:03:37.735Z",
+  "videoCheckedAt": "2026-12-01T02:03:37.735Z",
   "videos": [
+    {
+      "id": "oCapMqnkKnw",
+      "title": "Возим пустые прицепы по США. Бассейн почти готов",
+      "date": "2026-11-30",
+      "durationSeconds": null,
+      "description": "Всем привет!\nМы выезжаем из дома на работу после рестарта. Попадается много пустых прицепов, которые необходимо развезти по местам и много красивых видов. \nПриятного просмотра ❤️\n\n🔗 ССЫЛКИ:\n\n🌍 Мой инстаграм: @ALICE.FOX1\nhttps://instagram.com/alice.fox1?igshid=1e43ttqxlgdyg\n\n🌍 Инстаграм Сергея: @SERGO_TOP1\nhttps://instagram.com/sergo_top1?utm_medium=copy_link\n\n🌍 Телеграм: https://t.me/AnkaDalnoboi\n\n📦 Чехол на машину: https://link.amazon/B02MW49dY\n\n00:01 На парковке. Купили новый чехол для машины\n02:03 🎵 https://suno.com/s/H9jRbhFwTzpTKP8i\n02:57 Вот что мы везём \n05:17 Мы в Техасе \n04:50 🎵 https://suno.com/s/kmnBAtlT71ooZjQG\n06:49 Болталка за рулем \n08:16 Кактусы без иголок\n09:21 Денвер, Колорадо\n11:21 🎵 https://suno.com/s/C27rzdzVdbK4qhrl\n13:07 Строительство бассейна. Заключительный этап\n13:07 🎵 https://suno.com/s/6SVLkPl5WdzkXjJs\n15:56 🎵 https://suno.com/s/l6hlgdLkbzkShjo7\n17:25 Канзас. Интересные породы\n18:33 🎵 https://suno.com/s/1lgewaYh9fgdO2si\n20:18 Осень в штате Теннесси \n20:59 Разрушенная горная дорога\n24:33 🎵 https://suno.com/s/FAibhFKttJjp3Bzi\n25:53 Заехали за продуктами \n27:38 Снова везём воздух\n29:34 Авария на дороге, объезжаем козьими тропами\n31:57 🎵 https://suno.com/s/OUMgWyvrF8fGkflU\n33:32 Заставили подметать трейлер\n35:32 Прекрасная погода в Калифорнии \n36:05 Не загадывай, как говорится. Пошел дождь и всё стало хмурым",
+      "url": "https://www.youtube.com/watch?v=oCapMqnkKnw",
+      "image": "https://i.ytimg.com/vi/oCapMqnkKnw/hqdefault.jpg"
+    },
     {
       "id": "qLdK52G1c7k",
       "title": "Семейный дальнобой по США. Рано приехали. Наблюдаем за строительством бассейна",
@@ -151,7 +160,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-11-30T08:22:58.196Z",
+    "observedAt": "2026-12-01T02:03:37.735Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
@@ -163,8 +172,12 @@
   },
   "mileageChecks": {
     "qLdK52G1c7k": {
-      "checkedAt": "2026-11-29T22:40:39.299Z",
+      "checkedAt": "2026-12-01T02:03:37.735Z",
       "hash": "0ce846c31cf1b428c6268f2af26a08d2603d33842542234d0cb5312ed707b1a2"
+    },
+    "oCapMqnkKnw": {
+      "checkedAt": "2026-12-01T02:03:37.735Z",
+      "hash": "1d296ac85cab9ecaf43c139f854be0858111e5a8856e96ff15f6d6897b111a95"
     }
   },
   "subscriberCountHidden": false
