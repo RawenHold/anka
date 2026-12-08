@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-12-08T10:55:59.217Z",
-  "videoCheckedAt": "2026-12-08T10:55:59.217Z",
+  "lastCheckedAt": "2026-12-08T23:33:39.183Z",
+  "videoCheckedAt": "2026-12-08T23:33:39.183Z",
   "videos": [
+    {
+      "id": "pHC41D1rtQ8",
+      "title": "Сколько стоит заезд в сервис. Плановое ТО",
+      "date": "2026-12-08",
+      "durationSeconds": null,
+      "description": "Привет всем!\nМы добрались до Сакраменто, чтобы попасть на дилерскую к мастеру. Заехали на плановое ТО, а нашли новую проблему, благо решаемую. Выехали работать после сервиса с облегчением 🚚\nПриятного просмотра ❤️\n\n🔗 ССЫЛКИ:\n\n🌍 Мой инстаграм: @ALICE.FOX1\nhttps://instagram.com/alice.fox1?igshid=1e43ttqxlgdyg\n\n🌍 Инстаграм Сергея: @SERGO_TOP1\nhttps://instagram.com/sergo_top1?utm_medium=copy_link\n\n🌍 Телеграм: https://t.me/AnkaDalnoboi\n\n📍 Дилерская Volvo https://maps.app.goo.gl/G1HVwK1tUNPdKnZ56?g_st=ic\n\n00:01 Берём в аренду легковую машину на 2 дня\n01:38 Так парковаться не стоит\n03:37 Прибыли на дилерскую Volvo \n05:24 🎵 https://suno.com/s/lG1kdmIcOSkcQyRC\n05:38 Приехали в IKEA\n13:08 Заселяемся в гостиницу \n15:37 Пришли в спортзал\n16:05 🎵 https://suno.com/s/lHz7OmYIaWmzA88w\n16:46 Приехали за траком. Петр нас подкармливает\n18:32 Что сделано по траку и сколько это стоило\n24:04 Подарили монетку подписчику на дилерской\n24:51 🎵 https://suno.com/s/Sxgjp1Bib5dqtG1P\n25:47 Едем менять передние колеса\n30:37 Наш первый снег\n30:37 🎵 https://suno.com/s/FAibhFKttJjp3Bzi\n32:13 Соленое озеро в Юте\n34:08 Мы в Чикаго\n34:28 Вот это меня занесло!\n34:28 🎵 https://suno.com/s/mBgcJ8cGybO5K8NF\n38:03 Приехали смотреть мебель для зоны бассейна\n41:32 🎵 https://suno.com/s/Ep1EOMJSitHbgSvr\n42:13 Завтрак во Флориде \n43:45 Делаем рестарт в Чикаго",
+      "url": "https://www.youtube.com/watch?v=pHC41D1rtQ8",
+      "image": "https://i.ytimg.com/vi/pHC41D1rtQ8/hqdefault.jpg"
+    },
     {
       "id": "oCapMqnkKnw",
       "title": "Возим пустые прицепы по США. Бассейн почти готов",
@@ -160,7 +169,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-12-08T10:55:59.217Z",
+    "observedAt": "2026-12-08T23:33:39.183Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
@@ -172,12 +181,16 @@
   },
   "mileageChecks": {
     "qLdK52G1c7k": {
-      "checkedAt": "2026-12-07T21:54:25.958Z",
+      "checkedAt": "2026-12-08T23:33:39.183Z",
       "hash": "0ce846c31cf1b428c6268f2af26a08d2603d33842542234d0cb5312ed707b1a2"
     },
     "oCapMqnkKnw": {
-      "checkedAt": "2026-12-07T21:54:25.958Z",
+      "checkedAt": "2026-12-08T23:33:39.183Z",
       "hash": "1d296ac85cab9ecaf43c139f854be0858111e5a8856e96ff15f6d6897b111a95"
+    },
+    "pHC41D1rtQ8": {
+      "checkedAt": "2026-12-08T23:33:39.183Z",
+      "hash": "33a30ea2fe00309585f5710ca9fc4934e87f09f5fbc3014878646700e035d2ee"
     }
   },
   "subscriberCountHidden": false
