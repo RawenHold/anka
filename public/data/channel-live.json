@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-12-09T11:22:42.208Z",
-  "videoCheckedAt": "2026-12-09T11:22:42.208Z",
+  "lastCheckedAt": "2026-12-10T03:01:48.983Z",
+  "videoCheckedAt": "2026-12-10T03:01:48.983Z",
   "videos": [
     {
       "id": "pHC41D1rtQ8",
@@ -169,7 +169,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-12-09T11:22:42.208Z",
+    "observedAt": "2026-12-10T03:01:48.983Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
@@ -181,15 +181,15 @@
   },
   "mileageChecks": {
     "qLdK52G1c7k": {
-      "checkedAt": "2026-12-08T23:33:39.183Z",
+      "checkedAt": "2026-12-10T03:01:48.983Z",
       "hash": "0ce846c31cf1b428c6268f2af26a08d2603d33842542234d0cb5312ed707b1a2"
     },
     "oCapMqnkKnw": {
-      "checkedAt": "2026-12-08T23:33:39.183Z",
+      "checkedAt": "2026-12-10T03:01:48.983Z",
       "hash": "1d296ac85cab9ecaf43c139f854be0858111e5a8856e96ff15f6d6897b111a95"
     },
     "pHC41D1rtQ8": {
-      "checkedAt": "2026-12-08T23:33:39.183Z",
+      "checkedAt": "2026-12-10T03:01:48.983Z",
       "hash": "33a30ea2fe00309585f5710ca9fc4934e87f09f5fbc3014878646700e035d2ee"
     }
   },
