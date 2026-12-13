@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-12-12T05:53:11.530Z",
-  "videoCheckedAt": "2026-12-11T10:15:26.733Z",
+  "lastCheckedAt": "2026-12-13T00:08:49.639Z",
+  "videoCheckedAt": "2026-12-13T00:08:49.639Z",
   "videos": [
+    {
+      "id": "8kJzpj9o3uQ",
+      "title": "Оторвали дверь на трейлере. Наш первый снег в этом году",
+      "date": "2026-12-11",
+      "durationSeconds": null,
+      "description": "Всем привет!\nЭтот рейс у нас оказался насыщенным на события: то оторванная дверь, то аллигатор по пути 😅 Постараюсь выпускать видео почаще, если всё сложится по времени 🙌🏻\nПриятного просмотра ❤️\n\n🔗 ССЫЛКИ:\n\n🌍 Мой инстаграм: @ALICE.FOX1\nhttps://instagram.com/alice.fox1?igshid=1e43ttqxlgdyg\n\n🌍 Инстаграм Сергея: @SERGO_TOP1\nhttps://instagram.com/sergo_top1?utm_medium=copy_link\n\n🌍 Телеграм: https://t.me/AnkaDalnoboi\n\n00:01 Бежим по дождю в магазин\n02:41 Выехали спустя 2 суток\n04:55 Вручаем монетку нашему зрителю \n05:49 Как такое могло произойти?\n08:23 Постоянно ожидаешь отмену груза, не дают нормально работать \n10:19 🎵 Aakash Gandhi - The Rising\n10:54 Красивые облака\n13:05 Сергей пошел в русский магазин\n15:19 Встретили аллигатора на рест эрии\n16:03 Джорджия, зона отдыха \n17:56 Авария на трассе\n24:11 Монтана. Наш первый снег в этом году\n27:18 🎵 https://suno.com/s/NQcLXdeagk3HI29n\n29:32 Патентую!\n30:52 Заселяемся в гостиницу на рестарт",
+      "url": "https://www.youtube.com/watch?v=8kJzpj9o3uQ",
+      "image": "https://i.ytimg.com/vi/8kJzpj9o3uQ/hqdefault.jpg"
+    },
     {
       "id": "pHC41D1rtQ8",
       "title": "Сколько стоит заезд в сервис. Плановое ТО",
@@ -169,7 +178,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-12-12T05:53:11.530Z",
+    "observedAt": "2026-12-13T00:08:49.639Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
@@ -185,12 +194,16 @@
       "hash": "0ce846c31cf1b428c6268f2af26a08d2603d33842542234d0cb5312ed707b1a2"
     },
     "oCapMqnkKnw": {
-      "checkedAt": "2026-12-11T10:15:26.733Z",
+      "checkedAt": "2026-12-13T00:08:49.639Z",
       "hash": "1d296ac85cab9ecaf43c139f854be0858111e5a8856e96ff15f6d6897b111a95"
     },
     "pHC41D1rtQ8": {
-      "checkedAt": "2026-12-11T10:15:26.733Z",
+      "checkedAt": "2026-12-13T00:08:49.639Z",
       "hash": "33a30ea2fe00309585f5710ca9fc4934e87f09f5fbc3014878646700e035d2ee"
+    },
+    "8kJzpj9o3uQ": {
+      "checkedAt": "2026-12-13T00:08:49.639Z",
+      "hash": "c6e9402f03161f228476dec29a27a128e305a995ea1d7d7ea6724e63f4519cf4"
     }
   },
   "subscriberCountHidden": false
