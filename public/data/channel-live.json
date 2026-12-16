@@ -1,9 +1,18 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-12-15T05:08:10.919Z",
-  "videoCheckedAt": "2026-12-13T13:28:38.942Z",
+  "lastCheckedAt": "2026-12-16T03:44:16.765Z",
+  "videoCheckedAt": "2026-12-16T03:44:16.765Z",
   "videos": [
+    {
+      "id": "NqsFriIW6rU",
+      "title": "Что купили в рейс / Неожиданные новинки для нас / Работа на Амазоне",
+      "date": "2026-12-14",
+      "durationSeconds": null,
+      "description": "Привет всем!\nПеред рейсом мы сходили в магазин Costco за продуктами и нашли для себя вкусные новинки. Ну, а дальше как всегда рабочие будни дальнобойщиков и несколько ответов на вопросы. \nПриятного просмотра ❤️\n\n🔗 ССЫЛКИ:\n\n🌍 Мой инстаграм: @ALICE.FOX1\nhttps://instagram.com/alice.fox1?igshid=1e43ttqxlgdyg\n\n🌍 Инстаграм Сергея: @SERGO_TOP1\nhttps://instagram.com/sergo_top1?utm_medium=copy_link\n\n🌍 Телеграм: https://t.me/AnkaDalnoboi\n\n00:01 Идем за продуктами \n00:43 Распаковка \n08:29 Пробуем дуриан\n09:21 Замена дворников\n09:49 Кафе From Russia with love. Орегон\n11:03 🎵 https://youtu.be/tv3zqUVdG_Y?is=LboOFv69qL6BIamp\n11:37 База Амазон. Замена трейлера \n13:48 🎵 https://suno.com/s/Ep1EOMJSitHbgSvr\n15:21 Синий или сиреневый туман?\n16:17 Нам везет на двери от трейлера\n17:02 🎵 https://suno.com/s/H9jRbhFwTzpTKP8i\n17:43 Тихий океан по пути в Сан Диего\n19:01 🎵 https://suno.com/s/bKp2vIilgOauIbVn\n20:32 Гранат как лотерея\n21:40 Отменили груз, едем пустыми 100 миль\n25:51 🎵 https://suno.com/s/kmnBAtlT71ooZjQG\n27:10 Жарю лисички с луком и картошкой \n30:13 Огромный НПЗ\n30:51 Такое я видела только в кино\n33:03 Отвечаю на вопросы",
+      "url": "https://www.youtube.com/watch?v=NqsFriIW6rU",
+      "image": "https://i.ytimg.com/vi/NqsFriIW6rU/hqdefault.jpg"
+    },
     {
       "id": "8kJzpj9o3uQ",
       "title": "Оторвали дверь на трейлере. Наш первый снег в этом году",
@@ -178,7 +187,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-12-15T05:08:10.919Z",
+    "observedAt": "2026-12-16T03:44:16.765Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
@@ -198,12 +207,16 @@
       "hash": "1d296ac85cab9ecaf43c139f854be0858111e5a8856e96ff15f6d6897b111a95"
     },
     "pHC41D1rtQ8": {
-      "checkedAt": "2026-12-13T00:08:49.639Z",
+      "checkedAt": "2026-12-16T03:44:16.765Z",
       "hash": "33a30ea2fe00309585f5710ca9fc4934e87f09f5fbc3014878646700e035d2ee"
     },
     "8kJzpj9o3uQ": {
-      "checkedAt": "2026-12-13T00:08:49.639Z",
+      "checkedAt": "2026-12-16T03:44:16.765Z",
       "hash": "c6e9402f03161f228476dec29a27a128e305a995ea1d7d7ea6724e63f4519cf4"
+    },
+    "NqsFriIW6rU": {
+      "checkedAt": "2026-12-16T03:44:16.765Z",
+      "hash": "14847dc272dab0f49a420689ed29d1661957d8cb8bfd194d770332fb75df1561"
     }
   },
   "subscriberCountHidden": false
