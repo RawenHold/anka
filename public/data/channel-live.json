@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-12-24T00:21:59.819Z",
-  "videoCheckedAt": "2026-12-24T00:21:59.819Z",
+  "lastCheckedAt": "2026-12-24T11:28:55.233Z",
+  "videoCheckedAt": "2026-12-24T11:28:55.233Z",
   "videos": [
     {
       "id": "jG9ARbSgvo4",
@@ -196,7 +196,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-12-24T00:21:59.819Z",
+    "observedAt": "2026-12-24T11:28:55.233Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
