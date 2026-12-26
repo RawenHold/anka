@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "channelId": "UCmLSYJkWLEbcrF4By3StTvQ",
-  "lastCheckedAt": "2026-12-26T05:53:26.472Z",
-  "videoCheckedAt": "2026-12-25T21:19:35.768Z",
+  "lastCheckedAt": "2026-12-26T14:54:39.206Z",
+  "videoCheckedAt": "2026-12-26T14:54:39.206Z",
   "videos": [
     {
       "id": "jG9ARbSgvo4",
@@ -196,7 +196,7 @@
   ],
   "subscribers": {
     "count": 193000,
-    "observedAt": "2026-12-26T05:53:26.472Z",
+    "observedAt": "2026-12-26T14:54:39.206Z",
     "source": "youtube-channel-page"
   },
   "mileage": {
@@ -208,11 +208,11 @@
   },
   "mileageChecks": {
     "qLdK52G1c7k": {
-      "checkedAt": "2026-12-25T06:16:04.936Z",
+      "checkedAt": "2026-12-26T14:54:39.206Z",
       "hash": "0ce846c31cf1b428c6268f2af26a08d2603d33842542234d0cb5312ed707b1a2"
     },
     "oCapMqnkKnw": {
-      "checkedAt": "2026-12-25T06:16:04.936Z",
+      "checkedAt": "2026-12-26T14:54:39.206Z",
       "hash": "1d296ac85cab9ecaf43c139f854be0858111e5a8856e96ff15f6d6897b111a95"
     },
     "pHC41D1rtQ8": {
@@ -228,7 +228,7 @@
       "hash": "14847dc272dab0f49a420689ed29d1661957d8cb8bfd194d770332fb75df1561"
     },
     "jG9ARbSgvo4": {
-      "checkedAt": "2026-12-25T06:16:04.936Z",
+      "checkedAt": "2026-12-26T14:54:39.206Z",
       "hash": "f179fa990a374ff7d6c964a80948280cd4b5f2cf8fc245632d0b683186e5a6ab"
     }
   },
